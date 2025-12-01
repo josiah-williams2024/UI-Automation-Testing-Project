@@ -128,12 +128,12 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="CreatingTaskTests.cs" />
-    <Compile Include="DeletingTaskTests.cs" />
+    <Compile Include="CreatingTaskTest.cs" />
+    <Compile Include="UpdatingPriorityTest.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <Compile Include="SearchingAssigneeTests.cs" />
-    <Compile Include="UpdatingTaskTests.cs" />
-    <Compile Include="ValidateCreatingTaskTests.cs" />
+    <Compile Include="SearchingAssigneeTest.cs" />
+    <Compile Include="UpdatingAssigneeTest.cs" />
+    <Compile Include="ValidateCheckCreatingTaskTest.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="app.config" />

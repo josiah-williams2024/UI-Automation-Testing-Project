@@ -1,4 +1,10 @@
-﻿using System;
+﻿// FILE               : CreatingTaskTest.cs
+// PROJECT            : SQUITesting
+// PROGRAMMER		  : Josiah Williams
+// FIRST VERSION      : 2025-12-01
+// DESCRIPTION        : This file is where a test for creating task 
+
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.Threading;
@@ -10,10 +16,10 @@ using OpenQA.Selenium.Support.UI;
 using OpenQA.Selenium.Interactions;
 using NUnit.Framework;
 
-namespace SQUITesting  
+namespace SQUITesting
 {
     [TestFixture]
-    public class Test1Test
+    public class CreatingTaskTest
     {
         private IWebDriver driver;
         public IDictionary<string, object> vars { get; private set; }
@@ -34,7 +40,7 @@ namespace SQUITesting
         }
 
         [Test]
-        public void test1()
+        public void CreateTask_AssigneeJosiah_ShowsJosiah()
         {
             //Arrange
             driver.Navigate().GoToUrl("http://localhost:8080/TaskTracker/");
@@ -61,10 +67,7 @@ namespace SQUITesting
 
 
             //Assert
-            Assert.That(
-                driver.FindElement(By.CssSelector("td:nth-child(3)")).Text,
-                Is.EqualTo("Josiah")
-            );
+            Assert.That(driver.FindElement(By.CssSelector("td:nth-child(3)")).Text, Is.EqualTo("Josiah"));
         }
     }
 }

@@ -1,26 +1,26 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\SQUITesting\\",
+  "WorkspaceRootPath": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\assignment-4-ui-test-automation-josiah-williams2024\\SQUITesting\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{714B7F86-D636-441E-894D-D6C044671625}|SQUITesting\\SQUITesting.csproj|c:\\users\\josia\\onedrive\\desktop\\tempsource\\squitesting\\squitesting\\validatecreatingtasktests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{714B7F86-D636-441E-894D-D6C044671625}|SQUITesting\\SQUITesting.csproj|solutionrelative:squitesting\\validatecreatingtasktests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{714B7F86-D636-441E-894D-D6C044671625}|SQUITesting\\SQUITesting.csproj|c:\\users\\josia\\onedrive\\desktop\\tempsource\\assignment-4-ui-test-automation-josiah-williams2024\\squitesting\\squitesting\\searchingassigneetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{714B7F86-D636-441E-894D-D6C044671625}|SQUITesting\\SQUITesting.csproj|solutionrelative:squitesting\\searchingassigneetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{714B7F86-D636-441E-894D-D6C044671625}|SQUITesting\\SQUITesting.csproj|c:\\users\\josia\\onedrive\\desktop\\tempsource\\squitesting\\squitesting\\searchingassigneetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{714B7F86-D636-441E-894D-D6C044671625}|SQUITesting\\SQUITesting.csproj|solutionrelative:squitesting\\searchingassigneetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{714B7F86-D636-441E-894D-D6C044671625}|SQUITesting\\SQUITesting.csproj|c:\\users\\josia\\onedrive\\desktop\\tempsource\\assignment-4-ui-test-automation-josiah-williams2024\\squitesting\\squitesting\\creatingtasktest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{714B7F86-D636-441E-894D-D6C044671625}|SQUITesting\\SQUITesting.csproj|solutionrelative:squitesting\\creatingtasktest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{714B7F86-D636-441E-894D-D6C044671625}|SQUITesting\\SQUITesting.csproj|c:\\users\\josia\\onedrive\\desktop\\tempsource\\squitesting\\squitesting\\deletingtasktests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{714B7F86-D636-441E-894D-D6C044671625}|SQUITesting\\SQUITesting.csproj|solutionrelative:squitesting\\deletingtasktests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{714B7F86-D636-441E-894D-D6C044671625}|SQUITesting\\SQUITesting.csproj|c:\\users\\josia\\onedrive\\desktop\\tempsource\\assignment-4-ui-test-automation-josiah-williams2024\\squitesting\\squitesting\\updatingassigneetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{714B7F86-D636-441E-894D-D6C044671625}|SQUITesting\\SQUITesting.csproj|solutionrelative:squitesting\\updatingassigneetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{714B7F86-D636-441E-894D-D6C044671625}|SQUITesting\\SQUITesting.csproj|c:\\users\\josia\\onedrive\\desktop\\tempsource\\squitesting\\squitesting\\creatingtasktests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{714B7F86-D636-441E-894D-D6C044671625}|SQUITesting\\SQUITesting.csproj|solutionrelative:squitesting\\creatingtasktests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{714B7F86-D636-441E-894D-D6C044671625}|SQUITesting\\SQUITesting.csproj|c:\\users\\josia\\onedrive\\desktop\\tempsource\\assignment-4-ui-test-automation-josiah-williams2024\\squitesting\\squitesting\\updatingprioritytest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{714B7F86-D636-441E-894D-D6C044671625}|SQUITesting\\SQUITesting.csproj|solutionrelative:squitesting\\updatingprioritytest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{714B7F86-D636-441E-894D-D6C044671625}|SQUITesting\\SQUITesting.csproj|c:\\users\\josia\\onedrive\\desktop\\tempsource\\squitesting\\squitesting\\updatingtasktests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{714B7F86-D636-441E-894D-D6C044671625}|SQUITesting\\SQUITesting.csproj|solutionrelative:squitesting\\updatingtasktests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{714B7F86-D636-441E-894D-D6C044671625}|SQUITesting\\SQUITesting.csproj|c:\\users\\josia\\onedrive\\desktop\\tempsource\\assignment-4-ui-test-automation-josiah-williams2024\\squitesting\\squitesting\\validatecheckcreatingtasktest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{714B7F86-D636-441E-894D-D6C044671625}|SQUITesting\\SQUITesting.csproj|solutionrelative:squitesting\\validatecheckcreatingtasktest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,7 +30,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -43,66 +43,66 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "ValidateCreatingTaskTests.cs",
-              "DocumentMoniker": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\SQUITesting\\SQUITesting\\ValidateCreatingTaskTests.cs",
-              "RelativeDocumentMoniker": "SQUITesting\\ValidateCreatingTaskTests.cs",
-              "ToolTip": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\SQUITesting\\SQUITesting\\ValidateCreatingTaskTests.cs",
-              "RelativeToolTip": "SQUITesting\\ValidateCreatingTaskTests.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "SearchingAssigneeTest.cs",
+              "DocumentMoniker": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\assignment-4-ui-test-automation-josiah-williams2024\\SQUITesting\\SQUITesting\\SearchingAssigneeTest.cs",
+              "RelativeDocumentMoniker": "SQUITesting\\SearchingAssigneeTest.cs",
+              "ToolTip": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\assignment-4-ui-test-automation-josiah-williams2024\\SQUITesting\\SQUITesting\\SearchingAssigneeTest.cs",
+              "RelativeToolTip": "SQUITesting\\SearchingAssigneeTest.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAwwDwAAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-01T21:34:03.303Z",
+              "WhenOpened": "2025-12-01T23:16:02.897Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "SearchingAssigneeTests.cs",
-              "DocumentMoniker": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\SQUITesting\\SQUITesting\\SearchingAssigneeTests.cs",
-              "RelativeDocumentMoniker": "SQUITesting\\SearchingAssigneeTests.cs",
-              "ToolTip": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\SQUITesting\\SQUITesting\\SearchingAssigneeTests.cs",
-              "RelativeToolTip": "SQUITesting\\SearchingAssigneeTests.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "CreatingTaskTest.cs",
+              "DocumentMoniker": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\assignment-4-ui-test-automation-josiah-williams2024\\SQUITesting\\SQUITesting\\CreatingTaskTest.cs",
+              "RelativeDocumentMoniker": "SQUITesting\\CreatingTaskTest.cs",
+              "ToolTip": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\assignment-4-ui-test-automation-josiah-williams2024\\SQUITesting\\SQUITesting\\CreatingTaskTest.cs",
+              "RelativeToolTip": "SQUITesting\\CreatingTaskTest.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwEkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-01T21:31:14.944Z",
+              "WhenOpened": "2025-12-01T22:21:31.851Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "UpdatingTaskTests.cs",
-              "DocumentMoniker": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\SQUITesting\\SQUITesting\\UpdatingTaskTests.cs",
-              "RelativeDocumentMoniker": "SQUITesting\\UpdatingTaskTests.cs",
-              "ToolTip": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\SQUITesting\\SQUITesting\\UpdatingTaskTests.cs",
-              "RelativeToolTip": "SQUITesting\\UpdatingTaskTests.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "UpdatingAssigneeTest.cs",
+              "DocumentMoniker": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\assignment-4-ui-test-automation-josiah-williams2024\\SQUITesting\\SQUITesting\\UpdatingAssigneeTest.cs",
+              "RelativeDocumentMoniker": "SQUITesting\\UpdatingAssigneeTest.cs",
+              "ToolTip": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\assignment-4-ui-test-automation-josiah-williams2024\\SQUITesting\\SQUITesting\\UpdatingAssigneeTest.cs",
+              "RelativeToolTip": "SQUITesting\\UpdatingAssigneeTest.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwCwAAABWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-01T21:29:20.69Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "DeletingTaskTests.cs",
-              "DocumentMoniker": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\SQUITesting\\SQUITesting\\DeletingTaskTests.cs",
-              "RelativeDocumentMoniker": "SQUITesting\\DeletingTaskTests.cs",
-              "ToolTip": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\SQUITesting\\SQUITesting\\DeletingTaskTests.cs",
-              "RelativeToolTip": "SQUITesting\\DeletingTaskTests.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "UpdatingPriorityTest.cs",
+              "DocumentMoniker": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\assignment-4-ui-test-automation-josiah-williams2024\\SQUITesting\\SQUITesting\\UpdatingPriorityTest.cs",
+              "RelativeDocumentMoniker": "SQUITesting\\UpdatingPriorityTest.cs",
+              "ToolTip": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\assignment-4-ui-test-automation-josiah-williams2024\\SQUITesting\\SQUITesting\\UpdatingPriorityTest.cs",
+              "RelativeToolTip": "SQUITesting\\UpdatingPriorityTest.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAgwEcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-01T21:28:55.19Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "CreatingTaskTests.cs",
-              "DocumentMoniker": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\SQUITesting\\SQUITesting\\CreatingTaskTests.cs",
-              "RelativeDocumentMoniker": "SQUITesting\\CreatingTaskTests.cs",
-              "ToolTip": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\SQUITesting\\SQUITesting\\CreatingTaskTests.cs",
-              "RelativeToolTip": "SQUITesting\\CreatingTaskTests.cs",
-              "ViewState": "AgIAACMAAAAAAAAAAAAwwDcAAABKAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "ValidateCheckCreatingTaskTest.cs",
+              "DocumentMoniker": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\assignment-4-ui-test-automation-josiah-williams2024\\SQUITesting\\SQUITesting\\ValidateCheckCreatingTaskTest.cs",
+              "RelativeDocumentMoniker": "SQUITesting\\ValidateCheckCreatingTaskTest.cs",
+              "ToolTip": "C:\\Users\\josia\\OneDrive\\Desktop\\tempSource\\assignment-4-ui-test-automation-josiah-williams2024\\SQUITesting\\SQUITesting\\ValidateCheckCreatingTaskTest.cs",
+              "RelativeToolTip": "SQUITesting\\ValidateCheckCreatingTaskTest.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwEEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-01T21:12:41.578Z",
+              "WhenOpened": "2025-12-01T21:34:03.303Z",
               "EditorCaption": ""
             }
           ]
